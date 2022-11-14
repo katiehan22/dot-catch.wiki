@@ -10,5 +10,6 @@
 ### 4. Swiping/Liking 
 ### 5. Matching
 ### 6. Filters
+* Users can create, update, and delete filters for potential matches based on profile information categories, such as favorite coding language, tabs vs spaces, frontend vs backend, etc
 ### 7. Chats/messages
 ### 8. Production Readme
