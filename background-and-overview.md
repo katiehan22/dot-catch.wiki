@@ -1,1 +1,1 @@
-.catch() is a dating app designed for software engineers to connect and build meaningful relationships. 
+.catch() is a MERN stack dating app designed for software engineers to connect and build meaningful relationships. 
